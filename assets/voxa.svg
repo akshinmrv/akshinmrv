@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 290" width="1200" height="290" role="img" aria-label="~/projects/voxa  ·  featured">
+<title>~/projects/voxa  ·  featured</title>
+<style>
+text { font-family: 'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace; }
+.blink { animation: blink 1.1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+
+</style>
+<rect x="0.5" y="0.5" width="1199" height="289" rx="10" fill="#0a0a0a" stroke="#1e1e1e"/>
+<path d="M1 38.5 H1199" stroke="#1e1e1e"/>
+<circle cx="22" cy="19" r="5" fill="#3a3a3a"/><circle cx="40" cy="19" r="5" fill="#3a3a3a"/><circle cx="58" cy="19" r="5" fill="#3a3a3a"/>
+<text x="600.0" y="24" font-size="12" fill="#7a7a7a" font-weight="400" text-anchor="middle" >~/projects/voxa  ·  featured</text>
+<text x="32" y="80" font-size="19" fill="#7a7a7a" font-weight="400" text-anchor="start" >akshinmrv/</text><text x="146.6" y="80" font-size="19" fill="#f2f2f2" font-weight="700" text-anchor="start" >Voxa</text>
+<text x="1168" y="80" font-size="16" fill="#7a7a7a" font-weight="400" text-anchor="end" >★ 26  ·  3 forks  ·  v2.1.2  ·  MIT</text>
+<text x="32" y="120" font-size="17" fill="#d4d4d4" font-weight="400" text-anchor="start" >Open-source video dubbing that stays in sync with the speaker. Windows app, CLI and Docker. Whisper + 5</text>
+<text x="32" y="147" font-size="17" fill="#d4d4d4" font-weight="400" text-anchor="start" >translators + 6 voice engines incl. cloning. Free by default, runs locally, MIT.</text>
+<rect x="32" y="196" width="82" height="40" rx="5" fill="#0d0d0d" stroke="#3a3a3a"/>
+<text x="73.0" y="222" font-size="16" fill="#d4d4d4" font-weight="400" text-anchor="middle" >video</text>
+<path d="M121 216 H147" stroke="#7a7a7a"/><path d="M142 211 L148 216 L142 221" fill="none" stroke="#7a7a7a"/>
+<rect x="154" y="196" width="101" height="40" rx="5" fill="#0d0d0d" stroke="#3a3a3a"/>
+<text x="204.6" y="222" font-size="16" fill="#d4d4d4" font-weight="400" text-anchor="middle" >whisper</text>
+<path d="M262 216 H288" stroke="#7a7a7a"/><path d="M283 211 L289 216 L283 221" fill="none" stroke="#7a7a7a"/>
+<rect x="295" y="196" width="120" height="40" rx="5" fill="#0d0d0d" stroke="#3a3a3a"/>
+<text x="355.4" y="222" font-size="16" fill="#d4d4d4" font-weight="400" text-anchor="middle" >translate</text>
+<path d="M423 216 H449" stroke="#7a7a7a"/><path d="M444 211 L450 216 L444 221" fill="none" stroke="#7a7a7a"/>
+<rect x="456" y="196" width="140" height="40" rx="5" fill="#0d0d0d" stroke="#3a3a3a"/>
+<text x="525.4" y="222" font-size="16" fill="#d4d4d4" font-weight="400" text-anchor="middle" >tts / clone</text>
+<path d="M602 216 H628" stroke="#7a7a7a"/><path d="M623 211 L629 216 L623 221" fill="none" stroke="#7a7a7a"/>
+<rect x="635" y="196" width="63" height="40" rx="5" fill="#0d0d0d" stroke="#3a3a3a"/>
+<text x="666.5999999999999" y="222" font-size="16" fill="#d4d4d4" font-weight="400" text-anchor="middle" >mix</text>
+<path d="M705 216 H731" stroke="#7a7a7a"/><path d="M726 211 L732 216 L726 221" fill="none" stroke="#7a7a7a"/>
+<rect x="738" y="196" width="130" height="40" rx="5" fill="#0d2a1a" stroke="#39ff88"/>
+<text x="802.9999999999999" y="222" font-size="16" fill="#39ff88" font-weight="400" text-anchor="middle" >dubbed.mp4</text>
+<text x="1168" y="222" font-size="14" fill="#7a7a7a" font-weight="400" text-anchor="end" >pypi · ghcr · win installer</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="akshin@servoogle: ~">
+<title>akshin@servoogle: ~</title>
+<style>
+text { font-family: 'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace; }
+.blink { animation: blink 1.1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+.cv0 { transform: translateX(85.6px); animation: cv0 0.42s steps(6) 0.3s both; }@keyframes cv0 { from { transform: translateX(0); } to { transform: translateX(85.6px); } }
+.cv1 { transform: translateX(133.6px); animation: cv1 0.77s steps(11) 2.0s both; }@keyframes cv1 { from { transform: translateX(0); } to { transform: translateX(133.6px); } }
+@keyframes fade { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+.o1 { animation: fade .5s ease-out 0.9s both; }
+.o2 { animation: fade .5s ease-out 2.9s both; }
+.o3 { animation: fade .5s ease-out 3.4s both; }
+.o4 { animation: fade .5s ease-out 0.4s both; }
+</style>
+<rect x="0.5" y="0.5" width="1199" height="399" rx="10" fill="#0a0a0a" stroke="#1e1e1e"/>
+<path d="M1 38.5 H1199" stroke="#1e1e1e"/>
+<circle cx="22" cy="19" r="5" fill="#3a3a3a"/><circle cx="40" cy="19" r="5" fill="#3a3a3a"/><circle cx="58" cy="19" r="5" fill="#3a3a3a"/>
+<text x="600.0" y="24" font-size="12" fill="#7a7a7a" font-weight="400" text-anchor="middle" >akshin@servoogle: ~</text>
+
+<defs><pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#ffffff" opacity="0.018"/></pattern></defs>
+<text x="56" y="98" font-size="16" fill="#39ff88" font-weight="700" text-anchor="start" >❯</text><text x="78.4" y="98" font-size="16" fill="#f2f2f2" font-weight="400" text-anchor="start" >whoami</text>
+<g class="o1">
+<text x="56" y="158" font-size="50" fill="#f2f2f2" font-weight="700" text-anchor="start" letter-spacing="-1">Akshin Miranov</text>
+<text x="56" y="192" font-size="16" fill="#7a7a7a" font-weight="400" text-anchor="start" >founder &amp; engineer @ servoogle  ·  baku, azerbaijan</text>
+</g>
+<text x="56" y="232" font-size="16" fill="#39ff88" font-weight="700" text-anchor="start" >❯</text><text x="78.4" y="232" font-size="16" fill="#f2f2f2" font-weight="400" text-anchor="start" >cat ~/focus</text>
+<g class="o2"><rect x="56" y="252" width="46.0" height="32" rx="4" fill="none" stroke="#3a3a3a"/><text x="70" y="273" font-size="15" fill="#d4d4d4" font-weight="400" text-anchor="start" >ai</text><rect x="114.0" y="252" width="100.0" height="32" rx="4" fill="none" stroke="#3a3a3a"/><text x="128.0" y="273" font-size="15" fill="#d4d4d4" font-weight="400" text-anchor="start" >software</text><rect x="226.0" y="252" width="100.0" height="32" rx="4" fill="none" stroke="#3a3a3a"/><text x="240.0" y="273" font-size="15" fill="#d4d4d4" font-weight="400" text-anchor="start" >security</text><rect x="338.0" y="252" width="91.0" height="32" rx="4" fill="none" stroke="#3a3a3a"/><text x="352.0" y="273" font-size="15" fill="#d4d4d4" font-weight="400" text-anchor="start" >markets</text></g>
+<g class="o3"><text x="56" y="338" font-size="16" fill="#39ff88" font-weight="700" text-anchor="start" >❯</text><rect class="blink" x="78" y="323" width="10" height="19" fill="#39ff88"/></g>
+<rect class="cv0" x="76.4" y="80" width="81.6" height="26" fill="#0a0a0a"/><rect class="cv1" x="76.4" y="214" width="129.6" height="26" fill="#0a0a0a"/>
+<g class="o4"><path d="M792 76 V 344" stroke="#1e1e1e"/><text x="828" y="104" font-size="12" fill="#3a3a3a" font-weight="400" text-anchor="start" >0000</text><text x="876" y="104" font-size="12" fill="#39ff88" font-weight="400" text-anchor="start" opacity="0.85">61 6b 73 68 69 6e 6d 72</text><text x="1066" y="104" font-size="12" fill="#3a3a3a" font-weight="400" text-anchor="start" >akshinmr</text><text x="828" y="130" font-size="12" fill="#3a3a3a" font-weight="400" text-anchor="start" >0008</text><text x="876" y="130" font-size="12" fill="#7a7a7a" font-weight="400" text-anchor="start" >76 2f 2f 62 61 6b 75 20</text><text x="1066" y="130" font-size="12" fill="#3a3a3a" font-weight="400" text-anchor="start" >v//baku </text><text x="828" y="156" font-size="12" fill="#3a3a3a" font-weight="400" text-anchor="start" >0010</text><text x="876" y="156" font-size="12" fill="#7a7a7a" font-weight="400" text-anchor="start" >34 30 2e 34 31 4e 20 34</text><text x="1066" y="156" font-size="12" fill="#3a3a3a" font-weight="400" text-anchor="start" >40.41N 4</text><text x="828" y="182" font-size="12" fill="#3a3a3a" font-weight="400" text-anchor="start" >0018</text><text x="876" y="182" font-size="12" fill="#7a7a7a" font-weight="400" text-anchor="start" >39 2e 38 37 45 20 2f 61</text><text x="1066" y="182" font-size="12" fill="#3a3a3a" font-weight="400" text-anchor="start" >9.87E /a</text><text x="828" y="208" font-size="12" fill="#3a3a3a" font-weight="400" text-anchor="start" >0020</text><text x="876" y="208" font-size="12" fill="#7a7a7a" font-weight="400" text-anchor="start" >69 2f 73 65 63 2f 64 65</text><text x="1066" y="208" font-size="12" fill="#3a3a3a" font-weight="400" text-anchor="start" >i/sec/de</text><text x="828" y="234" font-size="12" fill="#3a3a3a" font-weight="400" text-anchor="start" >0028</text><text x="876" y="234" font-size="12" fill="#7a7a7a" font-weight="400" text-anchor="start" >76 2f 6d 6b 74         </text><text x="1066" y="234" font-size="12" fill="#3a3a3a" font-weight="400" text-anchor="start" >v/mkt</text><text x="828" y="278" font-size="12" fill="#3a3a3a" font-weight="400" text-anchor="start" >-- signature.bin --</text></g>
+<rect x="1" y="39" width="1198" height="360" rx="10" fill="url(#scan)"/>
+
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 56" width="1200" height="56" role="img" aria-label="end of session">
+<title>end of session</title>
+<style>text { font-family: 'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace; } .blink { animation: blink 1.1s steps(1) infinite; } @keyframes blink { 50% { opacity: 0; } } @media (prefers-reduced-motion: reduce) { .blink { animation: none; } }</style>
+<path d="M0 28 H430" stroke="#1e1e1e"/><path d="M778 28 H1200" stroke="#1e1e1e"/>
+<text x="600" y="33" font-size="13" fill="#7a7a7a" font-weight="400" text-anchor="middle" >[ session open · baku 40.41°N 49.87°E ]</text>
+<rect class="blink" x="760" y="20" width="7" height="15" fill="#39ff88"/>
+</svg>
