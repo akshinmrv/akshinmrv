@@ -12,7 +12,7 @@ text { font-family: 'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono'
 <circle cx="22" cy="19" r="5" fill="#3a3a3a"/><circle cx="40" cy="19" r="5" fill="#3a3a3a"/><circle cx="58" cy="19" r="5" fill="#3a3a3a"/>
 <text x="600.0" y="24" font-size="12" fill="#7a7a7a" font-weight="400" text-anchor="middle" >~/projects/voxa  ·  featured</text>
 <text x="32" y="80" font-size="19" fill="#7a7a7a" font-weight="400" text-anchor="start" >akshinmrv/</text><text x="146.6" y="80" font-size="19" fill="#f2f2f2" font-weight="700" text-anchor="start" >Voxa</text>
-<text x="1168" y="80" font-size="16" fill="#7a7a7a" font-weight="400" text-anchor="end" >★ 26  ·  3 forks  ·  v2.1.2  ·  MIT</text>
+<text x="1168" y="80" font-size="16" fill="#7a7a7a" font-weight="400" text-anchor="end" >★ 27  ·  3 forks  ·  v2.1.2  ·  MIT</text>
 <text x="32" y="120" font-size="17" fill="#d4d4d4" font-weight="400" text-anchor="start" >Open-source video dubbing that stays in sync with the speaker. Windows app, CLI and Docker. Whisper + 5</text>
 <text x="32" y="147" font-size="17" fill="#d4d4d4" font-weight="400" text-anchor="start" >translators + 6 voice engines incl. cloning. Free by default, runs locally, MIT.</text>
 <rect x="32" y="196" width="82" height="40" rx="5" fill="#0d0d0d" stroke="#3a3a3a"/>
