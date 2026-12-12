@@ -240,11 +240,11 @@ text { font-family: 'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono'
 <rect x="702" y="104" width="15" height="15" rx="2.5" fill="#0d3a22"><title>2026-07-12: 2</title></rect>
 <rect x="702" y="123" width="15" height="15" rx="2.5" fill="#39ff88"><title>2026-07-13: 10</title></rect>
 <rect x="702" y="142" width="15" height="15" rx="2.5" fill="#1fa35a"><title>2026-07-14: 7</title></rect>
-<rect x="702" y="161" width="15" height="15" rx="2.5" fill="#13663a"><title>2026-07-15: 3</title></rect>
-<rect x="702" y="180" width="15" height="15" rx="2.5" fill="#13663a"><title>2026-07-16: 3</title></rect>
+<rect x="702" y="161" width="15" height="15" rx="2.5" fill="#0d3a22"><title>2026-07-15: 3</title></rect>
+<rect x="702" y="180" width="15" height="15" rx="2.5" fill="#0d3a22"><title>2026-07-16: 3</title></rect>
 <rect x="702" y="199" width="15" height="15" rx="2.5" fill="#0d3a22"><title>2026-07-17: 1</title></rect>
 <rect x="702" y="218" width="15" height="15" rx="2.5" fill="#39ff88"><title>2026-07-18: 10</title></rect>
-<rect x="720" y="104" width="15" height="15" rx="2.5" fill="#13663a"><title>2026-07-19: 3</title></rect>
+<rect x="720" y="104" width="15" height="15" rx="2.5" fill="#0d3a22"><title>2026-07-19: 3</title></rect>
 <rect x="720" y="123" width="15" height="15" rx="2.5" fill="#151515"><title>2026-07-20: 0</title></rect>
 <rect x="720" y="142" width="15" height="15" rx="2.5" fill="#151515"><title>2026-07-21: 0</title></rect>
 <rect x="720" y="161" width="15" height="15" rx="2.5" fill="#151515"><title>2026-07-22: 0</title></rect>
@@ -254,7 +254,7 @@ text { font-family: 'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono'
 <rect x="740" y="104" width="15" height="15" rx="2.5" fill="#1fa35a"><title>2026-07-26: 7</title></rect>
 <rect x="740" y="123" width="15" height="15" rx="2.5" fill="#39ff88"><title>2026-07-27: 13</title></rect>
 <rect x="740" y="142" width="15" height="15" rx="2.5" fill="#39ff88"><title>2026-07-28: 10</title></rect>
-<rect x="740" y="161" width="15" height="15" rx="2.5" fill="#13663a"><title>2026-07-29: 3</title></rect>
+<rect x="740" y="161" width="15" height="15" rx="2.5" fill="#0d3a22"><title>2026-07-29: 3</title></rect>
 <rect x="740" y="180" width="15" height="15" rx="2.5" fill="#1fa35a"><title>2026-07-30: 6</title></rect>
 <rect x="740" y="199" width="15" height="15" rx="2.5" fill="#39ff88"><title>2026-07-31: 9</title></rect>
 <rect x="740" y="218" width="15" height="15" rx="2.5" fill="#13663a"><title>2026-08-01: 4</title></rect>
@@ -347,7 +347,7 @@ text { font-family: 'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono'
 <rect x="968" y="218" width="15" height="15" rx="2.5" fill="#151515"><title>2026-10-24: 0</title></rect>
 <rect x="986" y="104" width="15" height="15" rx="2.5" fill="#151515"><title>2026-10-25: 0</title></rect>
 <rect x="986" y="123" width="15" height="15" rx="2.5" fill="#151515"><title>2026-10-26: 0</title></rect>
-<rect x="986" y="142" width="15" height="15" rx="2.5" fill="#13663a"><title>2026-10-27: 3</title></rect>
+<rect x="986" y="142" width="15" height="15" rx="2.5" fill="#0d3a22"><title>2026-10-27: 3</title></rect>
 <rect x="986" y="161" width="15" height="15" rx="2.5" fill="#151515"><title>2026-10-28: 0</title></rect>
 <rect x="986" y="180" width="15" height="15" rx="2.5" fill="#151515"><title>2026-10-29: 0</title></rect>
 <rect x="986" y="199" width="15" height="15" rx="2.5" fill="#151515"><title>2026-10-30: 0</title></rect>
@@ -375,7 +375,7 @@ text { font-family: 'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono'
 <rect x="1044" y="199" width="15" height="15" rx="2.5" fill="#13663a"><title>2026-11-20: 4</title></rect>
 <rect x="1044" y="218" width="15" height="15" rx="2.5" fill="#13663a"><title>2026-11-21: 5</title></rect>
 <rect x="1062" y="104" width="15" height="15" rx="2.5" fill="#151515"><title>2026-11-22: 0</title></rect>
-<rect x="1062" y="123" width="15" height="15" rx="2.5" fill="#13663a"><title>2026-11-23: 3</title></rect>
+<rect x="1062" y="123" width="15" height="15" rx="2.5" fill="#0d3a22"><title>2026-11-23: 3</title></rect>
 <rect x="1062" y="142" width="15" height="15" rx="2.5" fill="#1fa35a"><title>2026-11-24: 6</title></rect>
 <rect x="1062" y="161" width="15" height="15" rx="2.5" fill="#151515"><title>2026-11-25: 0</title></rect>
 <rect x="1062" y="180" width="15" height="15" rx="2.5" fill="#151515"><title>2026-11-26: 0</title></rect>
@@ -384,7 +384,7 @@ text { font-family: 'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono'
 <rect x="1082" y="104" width="15" height="15" rx="2.5" fill="#151515"><title>2026-11-29: 0</title></rect>
 <rect x="1082" y="123" width="15" height="15" rx="2.5" fill="#151515"><title>2026-11-30: 0</title></rect>
 <rect x="1082" y="142" width="15" height="15" rx="2.5" fill="#0d3a22"><title>2026-12-01: 2</title></rect>
-<rect x="1082" y="161" width="15" height="15" rx="2.5" fill="#13663a"><title>2026-12-02: 3</title></rect>
+<rect x="1082" y="161" width="15" height="15" rx="2.5" fill="#0d3a22"><title>2026-12-02: 3</title></rect>
 <rect x="1082" y="180" width="15" height="15" rx="2.5" fill="#151515"><title>2026-12-03: 0</title></rect>
 <rect x="1082" y="199" width="15" height="15" rx="2.5" fill="#151515"><title>2026-12-04: 0</title></rect>
 <rect x="1082" y="218" width="15" height="15" rx="2.5" fill="#151515"><title>2026-12-05: 0</title></rect>
@@ -394,10 +394,11 @@ text { font-family: 'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono'
 <rect x="1100" y="161" width="15" height="15" rx="2.5" fill="#151515"><title>2026-12-09: 0</title></rect>
 <rect x="1100" y="180" width="15" height="15" rx="2.5" fill="#151515"><title>2026-12-10: 0</title></rect>
 <rect x="1100" y="199" width="15" height="15" rx="2.5" fill="#151515"><title>2026-12-11: 0</title></rect>
+<rect x="1100" y="218" width="15" height="15" rx="2.5" fill="#13663a"><title>2026-12-12: 5</title></rect>
 <text x="102.5" y="134" font-size="11" fill="#3a3a3a" font-weight="400" text-anchor="end" >mon</text>
 <text x="102.5" y="172" font-size="11" fill="#3a3a3a" font-weight="400" text-anchor="end" >wed</text>
 <text x="102.5" y="210" font-size="11" fill="#3a3a3a" font-weight="400" text-anchor="end" >fri</text>
-<text x="112.5" y="259" font-size="12" fill="#7a7a7a" font-weight="400" text-anchor="start" >267 contributions  ·  peak 23 in a day</text>
+<text x="112.5" y="259" font-size="12" fill="#7a7a7a" font-weight="400" text-anchor="start" >272 contributions  ·  peak 23 in a day</text>
 <text x="1010.5" y="259" font-size="11" fill="#3a3a3a" font-weight="400" text-anchor="end" >less</text>
 <rect x="1020.5" y="247" width="15" height="15" rx="2.5" fill="#151515"/>
 <rect x="1039.5" y="247" width="15" height="15" rx="2.5" fill="#0d3a22"/>
