@@ -35,7 +35,7 @@ text { font-family: 'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono'
 <rect x="427" y="99" width="10" height="15" rx="1.5" fill="#161616" opacity="1.00"/>
 <rect x="440" y="99" width="10" height="15" rx="1.5" fill="#161616" opacity="1.00"/>
 <rect x="453" y="99" width="10" height="15" rx="1.5" fill="#161616" opacity="1.00"/>
-<text x="572" y="112" font-size="15" fill="#f2f2f2" font-weight="400" text-anchor="end" >57.1%</text>
+<text x="572" y="112" font-size="15" fill="#f2f2f2" font-weight="400" text-anchor="end" >57.6%</text>
 <text x="28" y="143" font-size="16" fill="#d4d4d4" font-weight="400" text-anchor="start" >typescript</text>
 <rect x="180" y="130" width="10" height="15" rx="1.5" fill="#39ff88" opacity="0.86"/>
 <rect x="193" y="130" width="10" height="15" rx="1.5" fill="#39ff88" opacity="0.86"/>
@@ -43,7 +43,7 @@ text { font-family: 'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono'
 <rect x="219" y="130" width="10" height="15" rx="1.5" fill="#39ff88" opacity="0.86"/>
 <rect x="232" y="130" width="10" height="15" rx="1.5" fill="#39ff88" opacity="0.86"/>
 <rect x="245" y="130" width="10" height="15" rx="1.5" fill="#39ff88" opacity="0.86"/>
-<rect x="258" y="130" width="10" height="15" rx="1.5" fill="#39ff88" opacity="0.86"/>
+<rect x="258" y="130" width="10" height="15" rx="1.5" fill="#161616" opacity="1.00"/>
 <rect x="271" y="130" width="10" height="15" rx="1.5" fill="#161616" opacity="1.00"/>
 <rect x="284" y="130" width="10" height="15" rx="1.5" fill="#161616" opacity="1.00"/>
 <rect x="297" y="130" width="10" height="15" rx="1.5" fill="#161616" opacity="1.00"/>
@@ -59,7 +59,7 @@ text { font-family: 'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono'
 <rect x="427" y="130" width="10" height="15" rx="1.5" fill="#161616" opacity="1.00"/>
 <rect x="440" y="130" width="10" height="15" rx="1.5" fill="#161616" opacity="1.00"/>
 <rect x="453" y="130" width="10" height="15" rx="1.5" fill="#161616" opacity="1.00"/>
-<text x="572" y="143" font-size="15" fill="#7a7a7a" font-weight="400" text-anchor="end" >29.6%</text>
+<text x="572" y="143" font-size="15" fill="#7a7a7a" font-weight="400" text-anchor="end" >29.2%</text>
 <text x="28" y="174" font-size="16" fill="#7a7a7a" font-weight="400" text-anchor="start" >css</text>
 <rect x="180" y="161" width="10" height="15" rx="1.5" fill="#39ff88" opacity="0.72"/>
 <rect x="193" y="161" width="10" height="15" rx="1.5" fill="#161616" opacity="1.00"/>
@@ -83,7 +83,7 @@ text { font-family: 'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono'
 <rect x="427" y="161" width="10" height="15" rx="1.5" fill="#161616" opacity="1.00"/>
 <rect x="440" y="161" width="10" height="15" rx="1.5" fill="#161616" opacity="1.00"/>
 <rect x="453" y="161" width="10" height="15" rx="1.5" fill="#161616" opacity="1.00"/>
-<text x="572" y="174" font-size="15" fill="#7a7a7a" font-weight="400" text-anchor="end" >5.6%</text>
+<text x="572" y="174" font-size="15" fill="#7a7a7a" font-weight="400" text-anchor="end" >5.5%</text>
 <text x="28" y="205" font-size="16" fill="#7a7a7a" font-weight="400" text-anchor="start" >javascript</text>
 <rect x="180" y="192" width="10" height="15" rx="1.5" fill="#39ff88" opacity="0.58"/>
 <rect x="193" y="192" width="10" height="15" rx="1.5" fill="#161616" opacity="1.00"/>
@@ -107,7 +107,7 @@ text { font-family: 'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono'
 <rect x="427" y="192" width="10" height="15" rx="1.5" fill="#161616" opacity="1.00"/>
 <rect x="440" y="192" width="10" height="15" rx="1.5" fill="#161616" opacity="1.00"/>
 <rect x="453" y="192" width="10" height="15" rx="1.5" fill="#161616" opacity="1.00"/>
-<text x="572" y="205" font-size="15" fill="#7a7a7a" font-weight="400" text-anchor="end" >5.3%</text>
+<text x="572" y="205" font-size="15" fill="#7a7a7a" font-weight="400" text-anchor="end" >5.2%</text>
 <text x="28" y="236" font-size="16" fill="#7a7a7a" font-weight="400" text-anchor="start" >powershell</text>
 <rect x="180" y="223" width="10" height="15" rx="1.5" fill="#39ff88" opacity="0.44"/>
 <rect x="193" y="223" width="10" height="15" rx="1.5" fill="#161616" opacity="1.00"/>
