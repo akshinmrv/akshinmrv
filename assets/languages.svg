@@ -35,7 +35,7 @@ text { font-family: 'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono'
 <rect x="427" y="99" width="10" height="15" rx="1.5" fill="#161616" opacity="1.00"/>
 <rect x="440" y="99" width="10" height="15" rx="1.5" fill="#161616" opacity="1.00"/>
 <rect x="453" y="99" width="10" height="15" rx="1.5" fill="#161616" opacity="1.00"/>
-<text x="572" y="112" font-size="15" fill="#f2f2f2" font-weight="400" text-anchor="end" >60.4%</text>
+<text x="572" y="112" font-size="15" fill="#f2f2f2" font-weight="400" text-anchor="end" >60.5%</text>
 <text x="28" y="143" font-size="16" fill="#d4d4d4" font-weight="400" text-anchor="start" >typescript</text>
 <rect x="180" y="130" width="10" height="15" rx="1.5" fill="#39ff88" opacity="0.86"/>
 <rect x="193" y="130" width="10" height="15" rx="1.5" fill="#39ff88" opacity="0.86"/>
